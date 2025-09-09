@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Шапка з жанрами -->
+    <header class="site-header">
+      <nav class="genre-nav">
+        <ul>
+          <li>
+            <a href="#">
+              <img src="images/Icon-Pop.png" alt="Pop" />
+              <span>Pop</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="images/Icon-Tropical.png" alt="Tropical" />
+              <span>Tropical</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="images/Icon-Chill.png" alt="Chill" />
+              <span>Chill</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Секція з плейлистом -->
+    <section class="playlist-section">
+      <div class="playlist-container">
+        <h2 class="playlist-title">Playlist</h2>
+        <ul id="playlistContainer"></ul>
+    </section>
+
+    <section class="youtube-section">
+      <div class="youtube-wrapper">
+        <!-- Заглушка для відео -->
+        <div class="video-placeholder">YouTube Player
+        </div>
+
+        
+
+        <!-- Інформація про пісню -->
+        <div class="video-info">
+          <h3 class="song-title">Summer Waves</h3>
+          <p class="song-author">Ocean Sound Project</p>
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>

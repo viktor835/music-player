@@ -1,0 +1,266 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Базові стилі */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif; /* шрифт Inter */
+  font-size: 12px; /* розмір шрифту */
+  font-weight: 400; /* Regular */
+  color: #1c1c1e; /* колір тексту */
+}
+
+/* Шапка */
+.site-header {
+  background: linear-gradient(90deg, #e0f7fa, #e8f5e9);
+  padding: 12px 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Шапка сайту */
+.site-header {
+  background-color: #fafafa; /* або інший твій колір */
+  padding: 12px 12px; /* вертикальні відступи тільки для загальної шапки */
+  display: flex;
+  align-items: center; /* центрує по вертикалі */
+  justify-content: center; /* центрує по горизонталі */
+}
+
+/* Навігація */
+.genre-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0; /* прибираємо стандартні внутрішні відступи списку */
+  margin: 0;
+}
+
+.genre-nav li {
+  margin: 0 12px; /* горизонтальні відступи між кнопками */
+  padding: 0; /* обнуляємо всі внутрішні відступи */
+}
+
+.genre-nav a {
+  display: flex;
+  flex-direction: column; /* вертикально: іконка зверху, текст знизу */
+  align-items: center;
+  justify-content: center;
+  gap: 6px; /* відступ між іконкою і текстом */
+  background-color: #fafafa;
+  color: #1c1c1e;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+  padding: 12px 16px;
+  width: 80px; /* однакова ширина */
+  height: 90px; /* однакова висота */
+  border-radius: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.genre-nav img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.genre-btn:hover {
+  background: #357ab8;
+}
+
+/* Іконки */
+.genre-nav img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+/* Ховер */
+.genre-nav a:hover {
+  background-color: #b6ece3;
+}
+
+/* Активна кнопка */
+.genre-nav a.active {
+  background: #007aff;
+  color: #fff;
+}
+
+/* Секція з градієнтним фоном */
+.playlist-section {
+  background: linear-gradient(
+    180deg,
+    #d6f4ff 0%,
+    #b2ebe0 52%,
+    #b6ece3 56%,
+    #fdf5df 100%
+  );
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Контейнер плейлиста */
+.playlist-container {
+  width: 1152px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+/* Заголовок */
+.playlist-title {
+  font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 700; /* Bold */
+  color: #1c1c1e;
+  margin: 0 0 24px 0;
+  padding-left: 16px;
+}
+
+/* Пісня */
+.playlist-item {
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: background 0.25s ease;
+}
+
+/* Hover-ефект */
+.playlist-item:hover {
+  background: #b6ece3; /* новий колір */
+  cursor: pointer;
+}
+
+.song-name {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 500; /* Medium */
+  color: #1c1c1e;
+}
+
+.song-author {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400; /* Regular */
+  color: #6e6e73;
+}
+
+.youtube-section {
+  background: #ffffff;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.youtube-wrapper {
+  width: 1152px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+}
+
+
+.video-placeholder {
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+
+.video-info {
+  margin-top: 24px;
+  text-align: center;
+}
+
+#playlistContainer {
+  list-style: none; /* прибирає кружечки */
+  padding: 0; /* прибирає внутрішні відступи */
+  margin: 0; /* прибирає зовнішні */
+}
+
+.song-title {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700; /* Bold */
+  color: #1c1c1e;
+  margin: 12px;
+}
+
+.song-title a {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700; /* Bold */
+  color: #1c1c1e;
+  text-decoration: none; /* прибрати підкреслення */
+}
+
+.song-title a:hover {
+  color: #555; /* (опціонально) інший колір при наведенні */
+}
+
+.song-artist {
+  font-size: 14px;
+  font-weight: 400; /* Regular */
+  color: #6e6e73;
+  padding: 12px;
+}
+
+/* Ефект наведення */
+.song-item:hover {
+  background: #b6ece3;
+}
+
+.song-title,
+.song-artist {
+  margin: 0; /* прибрали стандартні відступи */
+  padding: 0; /* про всяк випадок */
+}
+
+/* Назва пісні */
+.song-title a {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700; /* Bold */
+  color: #1c1c1e;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 2px; /* менший відступ між назвою і артистом */
+}
+
+/* Артист */
+.song-artist {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6e6e73;
+  margin: 2px; /* прибираємо зайві відступи */
+}
+
+/* Контейнер для пісні */
+.song-item {
+  margin: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.video-responsive {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 */
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.video-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
